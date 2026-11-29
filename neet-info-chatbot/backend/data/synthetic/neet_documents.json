@@ -1,0 +1,203 @@
+
+[
+  {
+    "id": "DOC001",
+    "college": "Sunrise Medical College",
+    "year": "2025-26",
+    "type": "fee_notice",
+    "title": "Annual Tuition Fee Notice",
+    "content": "For the 2025-26 academic session, the annual tuition fee at Sunrise Medical College is Rs 120000."
+  },
+  {
+    "id": "DOC002",
+    "college": "Sunrise Medical College",
+    "year": "2026-27",
+    "type": "fee_notice",
+    "title": "Annual Tuition Fee Notice",
+    "content": "For the 2026-27 academic session, the annual tuition fee at Sunrise Medical College is Rs 135000."
+  },
+  {
+    "id": "DOC003",
+    "college": "Green Valley Medical College",
+    "year": "2025-26",
+    "type": "fee_notice",
+    "title": "Fee Circular",
+    "content": "The annual tuition fee for Green Valley Medical College for 2025-26 is Rs 110000."
+  },
+  {
+    "id": "DOC004",
+    "college": "Green Valley Medical College",
+    "year": "2026-27",
+    "type": "fee_notice",
+    "title": "Fee Circular",
+    "content": "The annual tuition fee for Green Valley Medical College for 2026-27 is Rs 125000."
+  },
+  {
+    "id": "DOC005",
+    "college": "Riverdale Medical College",
+    "year": "2025-26",
+    "type": "fee_notice",
+    "title": "Tuition Fee Notice",
+    "content": "Riverdale Medical College charges Rs 140000 annual tuition fee for session 2025-26."
+  },
+  {
+    "id": "DOC006",
+    "college": "Riverdale Medical College",
+    "year": "2026-27",
+    "type": "fee_notice",
+    "title": "Tuition Fee Notice",
+    "content": "Riverdale Medical College charges Rs 150000 annual tuition fee for session 2026-27."
+  },
+  {
+    "id": "DOC007",
+    "college": "City Medical College",
+    "year": "2025-26",
+    "type": "fee_notice",
+    "title": "Annual Fee Circular",
+    "content": "City Medical College annual tuition fee for 2025-26 is Rs 100000."
+  },
+  {
+    "id": "DOC008",
+    "college": "City Medical College",
+    "year": "2026-27",
+    "type": "fee_notice",
+    "title": "Annual Fee Circular",
+    "content": "City Medical College annual tuition fee for 2026-27 is Rs 115000."
+  },
+  {
+    "id": "DOC009",
+    "college": "Eastern Medical College",
+    "year": "2025-26",
+    "type": "fee_notice",
+    "title": "Fee Notification",
+    "content": "Eastern Medical College tuition fee for the 2025-26 session is Rs 130000 per year."
+  },
+  {
+    "id": "DOC010",
+    "college": "Eastern Medical College",
+    "year": "2026-27",
+    "type": "fee_notice",
+    "title": "Fee Notification",
+    "content": "Eastern Medical College tuition fee for the 2026-27 session is Rs 145000 per year."
+  },
+  {
+    "id": "DOC011",
+    "college": "National Medical College",
+    "year": "2025-26",
+    "type": "fee_notice",
+    "title": "Fee Structure",
+    "content": "National Medical College annual tuition fee for 2025-26 is Rs 160000."
+  },
+  {
+    "id": "DOC012",
+    "college": "National Medical College",
+    "year": "2026-27",
+    "type": "fee_notice",
+    "title": "Fee Structure",
+    "content": "National Medical College annual tuition fee for 2026-27 is Rs 175000."
+  },
+  {
+    "id": "DOC013",
+    "college": "Sunrise Medical College",
+    "year": "2025-26",
+    "type": "bond_rule",
+    "title": "Service Bond Rule",
+    "content": "Synthetic test rule: Sunrise Medical College requires a one-year service bond after course completion. The bond penalty for not completing the service is Rs 500000."
+  },
+  {
+    "id": "DOC014",
+    "college": "Green Valley Medical College",
+    "year": "2026-27",
+    "type": "bond_rule",
+    "title": "Bond Policy",
+    "content": "Green Valley Medical College requires a two-year service bond."
+  },
+  {
+    "id": "DOC015",
+    "college": "Riverdale Medical College",
+    "year": "2026-27",
+    "type": "bond_rule",
+    "title": "Service Bond Policy",
+    "content": "Riverdale Medical College requires a three-year rural service bond."
+  },
+  {
+    "id": "DOC016",
+    "college": "City Medical College",
+    "year": "2025-26",
+    "type": "bond_rule",
+    "title": "Bond Guidelines",
+    "content": "City Medical College does not require a compulsory service bond."
+  },
+  {
+    "id": "DOC017",
+    "college": "Sunrise Medical College",
+    "year": "2026-27",
+    "type": "counselling_rule",
+    "title": "Reporting Guidelines",
+    "content": "Candidates must complete document verification before final admission confirmation."
+  },
+  {
+    "id": "DOC018",
+    "college": "Green Valley Medical College",
+    "year": "2025-26",
+    "type": "counselling_rule",
+    "title": "Admission Guidelines",
+    "content": "Candidates must report to the allotted college within the reporting period announced by the counselling authority."
+  },
+  {
+    "id": "DOC019",
+    "college": "Riverdale Medical College",
+    "year": "2026-27",
+    "type": "counselling_rule",
+    "title": "Document Verification",
+    "content": "Candidates must submit original academic and identity documents during verification."
+  },
+  {
+    "id": "DOC020",
+    "college": "City Medical College",
+    "year": "2026-27",
+    "type": "counselling_rule",
+    "title": "Seat Allotment",
+    "content": "Seat allotment is subject to eligibility verification and availability of seats."
+  },
+  {
+    "id": "DOC021",
+    "college": "Eastern Medical College",
+    "year": "2026-27",
+    "type": "general",
+    "title": "College Information",
+    "content": "Eastern Medical College provides undergraduate medical education and clinical training."
+  },
+  {
+    "id": "DOC022",
+    "college": "National Medical College",
+    "year": "2026-27",
+    "type": "general",
+    "title": "College Information",
+    "content": "National Medical College offers medical education and hospital-based clinical exposure."
+  },
+  {
+    "id": "DOC023",
+    "college": "Sunrise Medical College",
+    "year": "2026-27",
+    "type": "noise",
+    "title": "Campus Notice",
+    "content": "The college library will remain open during regular academic working hours."
+  },
+  {
+    "id": "DOC024",
+    "college": "Green Valley Medical College",
+    "year": "2025-26",
+    "type": "noise",
+    "title": "Sports Announcement",
+    "content": "The annual sports event will be conducted according to the academic calendar."
+  },
+  {
+    "id": "DOC025",
+    "college": "Riverdale Medical College",
+    "year": "2026-27",
+    "type": "noise",
+    "title": "Campus Announcement",
+    "content": "The annual cultural programme will be organised by the student committee."
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "NOISE001",
+    "type": "irrelevant",
+    "content": "The college annual sports festival will be held in December. Students can register for cricket, football and badminton."
+  },
+  {
+    "id": "NOISE002",
+    "type": "irrelevant",
+    "content": "The university library will remain closed on Sunday due to scheduled maintenance."
+  },
+  {
+    "id": "NOISE003",
+    "type": "irrelevant",
+    "content": "The college cultural fest includes music, dance, photography and art competitions."
+  },
+  {
+    "id": "NOISE004",
+    "type": "irrelevant",
+    "content": "The university cricket team won the inter-college tournament."
+  },
+  {
+    "id": "NOISE005",
+    "type": "irrelevant",
+    "content": "The college canteen has introduced a new lunch menu for students."
+  },
+  {
+    "id": "NOISE006",
+    "type": "irrelevant",
+    "content": "The annual technology festival will include coding competitions and project exhibitions."
+  },
+  {
+    "id": "NOISE007",
+    "type": "irrelevant",
+    "content": "Students must submit their library books before the semester break."
+  },
+  {
+    "id": "NOISE008",
+    "type": "irrelevant",
+    "content": "The college is organizing a photography competition next month."
+  },
+  {
+    "id": "NOISE009",
+    "type": "irrelevant",
+    "content": "The university auditorium will be unavailable due to renovation work."
+  }
+]

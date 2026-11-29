@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pydantic-settings
+python-dotenv
+httpx
+pytest
+sentence-transformers
+rank-bm25
+pypdf

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "FEE001",
+    "college": "ABC Medical College",
+    "session": "2025-26",
+    "type": "fee_notice",
+    "content": "For the academic session 2025-26, the annual MBBS tuition fee is Rs. 120000 and hostel fee is Rs. 30000."
+  },
+  {
+    "id": "FEE002",
+    "college": "ABC Medical College",
+    "session": "2026-27",
+    "type": "fee_notice",
+    "content": "For the academic session 2026-27, the annual MBBS tuition fee is Rs. 125000 and hostel fee is Rs. 32000."
+  },
+  {
+    "id": "FEE003",
+    "college": "XYZ Medical College",
+    "session": "2025-26",
+    "type": "fee_notice",
+    "content": "For the academic session 2025-26, the annual MBBS tuition fee is Rs. 110000 and hostel fee is Rs. 28000."
+  },
+  {
+    "id": "FEE004",
+    "college": "XYZ Medical College",
+    "session": "2026-27",
+    "type": "fee_notice",
+    "content": "For the academic session 2026-27, the annual MBBS tuition fee is Rs. 115000 and hostel fee is Rs. 30000."
+  },
+  {
+    "id": "FEE005",
+    "college": "PQR Medical College",
+    "session": "2025-26",
+    "type": "fee_notice",
+    "content": "For the academic session 2025-26, the annual MBBS tuition fee is Rs. 135000 and hostel fee is Rs. 35000."
+  },
+  {
+    "id": "FEE006",
+    "college": "PQR Medical College",
+    "session": "2026-27",
+    "type": "fee_notice",
+    "content": "For the academic session 2026-27, the annual MBBS tuition fee is Rs. 140000 and hostel fee is Rs. 37000."
+  },
+  {
+    "id": "FEE007",
+    "college": "LMN Medical College",
+    "session": "2025-26",
+    "type": "fee_notice",
+    "content": "For the academic session 2025-26, the annual MBBS tuition fee is Rs. 100000 and hostel fee is Rs. 25000."
+  },
+  {
+    "id": "FEE008",
+    "college": "LMN Medical College",
+    "session": "2026-27",
+    "type": "fee_notice",
+    "content": "For the academic session 2026-27, the annual MBBS tuition fee is Rs. 105000 and hostel fee is Rs. 27000."
+  },
+  {
+    "id": "FEE009",
+    "college": "DEF Medical College",
+    "session": "2025-26",
+    "type": "fee_notice",
+    "content": "For the academic session 2025-26, the annual MBBS tuition fee is Rs. 150000 and hostel fee is Rs. 40000."
+  },
+  {
+    "id": "FEE010",
+    "college": "DEF Medical College",
+    "session": "2026-27",
+    "type": "fee_notice",
+    "content": "For the academic session 2026-27, the annual MBBS tuition fee is Rs. 155000 and hostel fee is Rs. 42000."
+  },
+  {
+    "id": "FEE011",
+    "college": "GHI Medical College",
+    "session": "2025-26",
+    "type": "fee_notice",
+    "content": "For the academic session 2025-26, the annual MBBS tuition fee is Rs. 90000 and hostel fee is Rs. 22000."
+  },
+  {
+    "id": "FEE012",
+    "college": "GHI Medical College",
+    "session": "2026-27",
+    "type": "fee_notice",
+    "content": "For the academic session 2026-27, the annual MBBS tuition fee is Rs. 95000 and hostel fee is Rs. 24000."
+  }
+]

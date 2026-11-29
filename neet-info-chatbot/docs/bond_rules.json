@@ -1,0 +1,31 @@
+
+[
+  {
+    "id": "BOND001",
+    "college": "ABC Medical College",
+    "session": "2025-26",
+    "type": "bond_rule",
+    "content": "Synthetic rule for testing: MBBS students must complete 2 years of compulsory service after graduation. The bond penalty for failure to complete the service is Rs. 1000000."
+  },
+  {
+    "id": "BOND002",
+    "college": "XYZ Medical College",
+    "session": "2025-26",
+    "type": "bond_rule",
+    "content": "Synthetic rule for testing: MBBS students must complete 1 year of compulsory service. The penalty for breaking the service bond is Rs. 500000."
+  },
+  {
+    "id": "BOND003",
+    "college": "PQR Medical College",
+    "session": "2026-27",
+    "type": "bond_rule",
+    "content": "Synthetic rule for testing: Students admitted in the 2026-27 session must complete 2 years of service. The bond penalty is Rs. 800000."
+  },
+  {
+    "id": "BOND004",
+    "college": "LMN Medical College",
+    "session": "2026-27",
+    "type": "bond_rule",
+    "content": "Synthetic rule for testing: Students must complete 1 year of compulsory service after MBBS. The penalty for non-compliance is Rs. 600000."
+  }
+]
