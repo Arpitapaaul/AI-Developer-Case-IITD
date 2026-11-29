@@ -1,0 +1,81 @@
+
+:root {
+  font-family: "Inter", "Segoe UI", Roboto, sans-serif;
+  color: #202943;
+  background: #f5f7fc;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --primary: #6675e8;
+  --primary-dark: #5363d5;
+  --sidebar: #151e35;
+  --sidebar-hover: #293754;
+  --background: #f5f7fc;
+  --surface: #ffffff;
+  --text: #202943;
+  --muted: #8793aa;
+  --border: #e8ecf4;
+  --success: #13a879;
+  --success-bg: #e8f8f1;
+  --shadow: 0 8px 28px rgba(31, 45, 80, 0.06);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--background);
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  color: var(--text);
+  font-weight: 650;
+  line-height: 1.3;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  background: rgba(102, 117, 232, 0.18);
+}

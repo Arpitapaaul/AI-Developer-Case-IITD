@@ -1,0 +1,37 @@
+[
+  {
+    "job_id": "JOB001",
+    "title": "Python Developer",
+    "skills": ["Python", "SQL", "FastAPI", "Git"],
+    "experience_years": 1,
+    "education": "B.Tech"
+  },
+  {
+    "job_id": "JOB002",
+    "title": "Data Analyst",
+    "skills": ["Python", "SQL", "Excel", "Power BI", "Pandas"],
+    "experience_years": 1,
+    "education": "B.Tech"
+  },
+  {
+    "job_id": "JOB003",
+    "title": "Machine Learning Engineer",
+    "skills": ["Python", "Machine Learning", "TensorFlow", "Pandas", "NumPy"],
+    "experience_years": 2,
+    "education": "B.Tech"
+  },
+  {
+    "job_id": "JOB004",
+    "title": "Frontend Developer",
+    "skills": ["React", "JavaScript", "HTML", "CSS", "Git"],
+    "experience_years": 1,
+    "education": "B.Tech"
+  },
+  {
+    "job_id": "JOB005",
+    "title": "Backend Developer",
+    "skills": ["Python", "Django", "SQL", "REST API", "Docker"],
+    "experience_years": 2,
+    "education": "B.Tech"
+  }
+]

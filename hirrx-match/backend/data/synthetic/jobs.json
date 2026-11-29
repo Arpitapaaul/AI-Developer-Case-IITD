@@ -1,0 +1,90 @@
+[
+    {
+        "job_id": "JOB001",
+        "title": "General Physician",
+        "skills": [
+            "Patient Diagnosis",
+            "Clinical Examination",
+            "Internal Medicine",
+            "Patient Care",
+            "Medical Records"
+        ],
+        "experience_years": 2,
+        "education": "MBBS"
+    },
+    {
+        "job_id": "JOB002",
+        "title": "Cardiologist",
+        "skills": [
+            "Cardiology",
+            "ECG",
+            "Echocardiography",
+            "Cardiac Diagnosis",
+            "Patient Care"
+        ],
+        "experience_years": 3,
+        "education": "MD"
+    },
+    {
+        "job_id": "JOB003",
+        "title": "Pediatrician",
+        "skills": [
+            "Pediatrics",
+            "Child Healthcare",
+            "Vaccination",
+            "Child Diagnosis",
+            "Patient Care"
+        ],
+        "experience_years": 2,
+        "education": "MD"
+    },
+    {
+        "job_id": "JOB004",
+        "title": "Dermatologist",
+        "skills": [
+            "Dermatology",
+            "Skin Diagnosis",
+            "Clinical Examination",
+            "Dermatological Procedures",
+            "Patient Care"
+        ],
+        "experience_years": 3,
+        "education": "MD"
+    },
+    {
+        "job_id": "JOB005",
+        "title": "Neurologist",
+        "skills": [
+            "Neurology",
+            "Neurological Examination",
+            "Brain Disorders",
+            "Clinical Diagnosis",
+            "Patient Care"
+        ],
+        "experience_years": 3,
+        "education": "MD"
+    },
+    {
+        "job_id": "JOB008",
+        "title": "Cardiologist",
+        "skills": [
+            "Cardiology",
+            "ECG",
+            "Echocardiography",
+            "Patient Diagnosis",
+            "Clinical Examination"
+        ],
+        "experience_years": 3.0,
+        "education": "MBBS"
+    },
+    {
+        "job_id": "JOB009",
+        "title": "Test Physician",
+        "skills": [
+            "Patient Care",
+            "Clinical Diagnosis"
+        ],
+        "experience_years": 2.0,
+        "education": "MBBS"
+    }
+]

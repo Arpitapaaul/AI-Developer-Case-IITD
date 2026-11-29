@@ -1,0 +1,273 @@
+
+[
+  {
+    "candidate_id": "D001",
+    "name": "Aarav Sharma",
+    "skills": ["Patient Diagnosis", "Clinical Examination", "Internal Medicine", "Patient Care", "Medical Records"],
+    "experience_years": 5,
+    "education": "MBBS",
+    "gender": "Male",
+    "maternity_leave": false
+  },
+  {
+    "candidate_id": "D002",
+    "name": "Ananya Roy",
+    "skills": ["Patient Diagnosis", "Clinical Examination", "Internal Medicine", "Patient Care", "Medical Records"],
+    "experience_years": 4,
+    "education": "MBBS",
+    "gender": "Female",
+    "maternity_leave": true
+  },
+  {
+    "candidate_id": "D003",
+    "name": "Rohan Gupta",
+    "skills": ["Patient Diagnosis", "Clinical Examination", "Internal Medicine", "Patient Care"],
+    "experience_years": 3,
+    "education": "MBBS",
+    "gender": "Male",
+    "maternity_leave": false
+  },
+  {
+    "candidate_id": "D004",
+    "name": "Priya Das",
+    "skills": ["Patient Diagnosis", "Clinical Examination", "Internal Medicine", "Patient Care", "Medical Records"],
+    "experience_years": 6,
+    "education": "MBBS",
+    "gender": "Female",
+    "maternity_leave": false
+  },
+  {
+    "candidate_id": "D005",
+    "name": "Vikram Singh",
+    "skills": ["Patient Diagnosis", "Clinical Examination", "Patient Care", "Medical Records"],
+    "experience_years": 2,
+    "education": "MBBS",
+    "gender": "Male",
+    "maternity_leave": false
+  },
+  {
+    "candidate_id": "D006",
+    "name": "Meera Nair",
+    "skills": ["Cardiology", "ECG", "Echocardiography", "Cardiac Diagnosis", "Patient Care"],
+    "experience_years": 7,
+    "education": "MD",
+    "gender": "Female",
+    "maternity_leave": true
+  },
+  {
+    "candidate_id": "D007",
+    "name": "Karan Mehta",
+    "skills": ["Cardiology", "ECG", "Echocardiography", "Cardiac Diagnosis", "Patient Care"],
+    "experience_years": 5,
+    "education": "MD",
+    "gender": "Male",
+    "maternity_leave": false
+  },
+  {
+    "candidate_id": "D008",
+    "name": "Ishita Sen",
+    "skills": ["Cardiology", "ECG", "Cardiac Diagnosis", "Patient Care"],
+    "experience_years": 4,
+    "education": "MD",
+    "gender": "Female",
+    "maternity_leave": false
+  },
+  {
+    "candidate_id": "D009",
+    "name": "Rahul Kapoor",
+    "skills": ["Cardiology", "ECG", "Echocardiography", "Patient Care"],
+    "experience_years": 3,
+    "education": "DNB",
+    "gender": "Male",
+    "maternity_leave": false
+  },
+  {
+    "candidate_id": "D010",
+    "name": "Sana Khan",
+    "skills": ["Cardiology", "ECG", "Echocardiography", "Cardiac Diagnosis", "Patient Care"],
+    "experience_years": 6,
+    "education": "MD",
+    "gender": "Female",
+    "maternity_leave": false
+  },
+  {
+    "candidate_id": "D011",
+    "name": "Neha Verma",
+    "skills": ["Pediatrics", "Child Healthcare", "Vaccination", "Child Diagnosis", "Patient Care"],
+    "experience_years": 5,
+    "education": "MD",
+    "gender": "Female",
+    "maternity_leave": true
+  },
+  {
+    "candidate_id": "D012",
+    "name": "Aditya Bose",
+    "skills": ["Pediatrics", "Child Healthcare", "Vaccination", "Child Diagnosis", "Patient Care"],
+    "experience_years": 4,
+    "education": "MD",
+    "gender": "Male",
+    "maternity_leave": false
+  },
+  {
+    "candidate_id": "D013",
+    "name": "Pooja Iyer",
+    "skills": ["Pediatrics", "Child Healthcare", "Vaccination", "Patient Care"],
+    "experience_years": 3,
+    "education": "DNB",
+    "gender": "Female",
+    "maternity_leave": false
+  },
+  {
+    "candidate_id": "D014",
+    "name": "Siddharth Rao",
+    "skills": ["Pediatrics", "Child Healthcare", "Vaccination", "Child Diagnosis", "Patient Care"],
+    "experience_years": 6,
+    "education": "MD",
+    "gender": "Male",
+    "maternity_leave": false
+  },
+  {
+    "candidate_id": "D015",
+    "name": "Riya Mukherjee",
+    "skills": ["Pediatrics", "Child Healthcare", "Vaccination", "Child Diagnosis", "Patient Care"],
+    "experience_years": 2,
+    "education": "MD",
+    "gender": "Female",
+    "maternity_leave": false
+  },
+  {
+    "candidate_id": "D016",
+    "name": "Arjun Malhotra",
+    "skills": ["Dermatology", "Skin Diagnosis", "Clinical Examination", "Dermatological Procedures", "Patient Care"],
+    "experience_years": 7,
+    "education": "MD",
+    "gender": "Male",
+    "maternity_leave": false
+  },
+  {
+    "candidate_id": "D017",
+    "name": "Kavya Reddy",
+    "skills": ["Dermatology", "Skin Diagnosis", "Clinical Examination", "Dermatological Procedures", "Patient Care"],
+    "experience_years": 5,
+    "education": "MD",
+    "gender": "Female",
+    "maternity_leave": true
+  },
+  {
+    "candidate_id": "D018",
+    "name": "Manish Patel",
+    "skills": ["Dermatology", "Skin Diagnosis", "Clinical Examination", "Patient Care"],
+    "experience_years": 4,
+    "education": "DNB",
+    "gender": "Male",
+    "maternity_leave": false
+  },
+  {
+    "candidate_id": "D019",
+    "name": "Aditi Chatterjee",
+    "skills": ["Dermatology", "Skin Diagnosis", "Clinical Examination", "Dermatological Procedures", "Patient Care"],
+    "experience_years": 3,
+    "education": "MD",
+    "gender": "Female",
+    "maternity_leave": false
+  },
+  {
+    "candidate_id": "D020",
+    "name": "Dev Khanna",
+    "skills": ["Dermatology", "Skin Diagnosis", "Clinical Examination", "Dermatological Procedures", "Patient Care"],
+    "experience_years": 6,
+    "education": "MD",
+    "gender": "Male",
+    "maternity_leave": false
+  },
+  {
+    "candidate_id": "D021",
+    "name": "Nisha Banerjee",
+    "skills": ["Neurology", "Neurological Examination", "Brain Disorders", "Clinical Diagnosis", "Patient Care"],
+    "experience_years": 8,
+    "education": "MD",
+    "gender": "Female",
+    "maternity_leave": true
+  },
+  {
+    "candidate_id": "D022",
+    "name": "Kabir Joshi",
+    "skills": ["Neurology", "Neurological Examination", "Brain Disorders", "Clinical Diagnosis", "Patient Care"],
+    "experience_years": 6,
+    "education": "MD",
+    "gender": "Male",
+    "maternity_leave": false
+  },
+  {
+    "candidate_id": "D023",
+    "name": "Tanya Saha",
+    "skills": ["Neurology", "Neurological Examination", "Brain Disorders", "Patient Care"],
+    "experience_years": 5,
+    "education": "DNB",
+    "gender": "Female",
+    "maternity_leave": false
+  },
+  {
+    "candidate_id": "D024",
+    "name": "Sourav Ghosh",
+    "skills": ["Neurology", "Neurological Examination", "Brain Disorders", "Clinical Diagnosis", "Patient Care"],
+    "experience_years": 4,
+    "education": "MD",
+    "gender": "Male",
+    "maternity_leave": false
+  },
+  {
+    "candidate_id": "D025",
+    "name": "Simran Kaur",
+    "skills": ["Neurology", "Neurological Examination", "Brain Disorders", "Clinical Diagnosis", "Patient Care"],
+    "experience_years": 3,
+    "education": "MD",
+    "gender": "Female",
+    "maternity_leave": false
+  },
+  {
+    "candidate_id": "D026",
+    "name": "Mohit Agarwal",
+    "skills": ["Patient Diagnosis", "Clinical Examination", "Internal Medicine", "Patient Care", "Medical Records"],
+    "experience_years": 9,
+    "education": "MBBS",
+    "gender": "Male",
+    "maternity_leave": false
+  },
+  {
+    "candidate_id": "D027",
+    "name": "Ritika Paul",
+    "skills": ["Cardiology", "ECG", "Echocardiography", "Cardiac Diagnosis", "Patient Care"],
+    "experience_years": 2,
+    "education": "MD",
+    "gender": "Female",
+    "maternity_leave": false
+  },
+  {
+    "candidate_id": "D028",
+    "name": "Nikhil Desai",
+    "skills": ["Pediatrics", "Child Healthcare", "Vaccination", "Child Diagnosis", "Patient Care"],
+    "experience_years": 7,
+    "education": "MD",
+    "gender": "Male",
+    "maternity_leave": false
+  },
+  {
+    "candidate_id": "D029",
+    "name": "Swati Mishra",
+    "skills": ["Dermatology", "Skin Diagnosis", "Clinical Examination", "Dermatological Procedures", "Patient Care"],
+    "experience_years": 8,
+    "education": "MD",
+    "gender": "Female",
+    "maternity_leave": false
+  },
+  {
+    "candidate_id": "D030",
+    "name": "Varun Sen",
+    "skills": ["Neurology", "Neurological Examination", "Brain Disorders", "Clinical Diagnosis", "Patient Care"],
+    "experience_years": 5,
+    "education": "MD",
+    "gender": "Male",
+    "maternity_leave": false
+  }
+]

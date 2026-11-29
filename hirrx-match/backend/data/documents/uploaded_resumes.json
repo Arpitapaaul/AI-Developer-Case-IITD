@@ -1,0 +1,225 @@
+[
+    {
+        "candidate_id": "R563B865A",
+        "name": "DR. ANANYA ROY",
+        "skills": [],
+        "experience_years": 0.0,
+        "education": "B.E.",
+        "preferred_roles": [],
+        "gender": "Not specified",
+        "maternity_leave": "Not specified"
+    },
+    {
+        "candidate_id": "R4B2FFDB6",
+        "name": "DR. ANANYA ROY",
+        "skills": [
+            "MBBS",
+            "MS",
+            "General Medicine",
+            "Internal Medicine",
+            "Patient Diagnosis",
+            "Clinical Examination",
+            "Patient Care",
+            "Medical Records",
+            "Pediatrics",
+            "Surgery",
+            "Treatment Planning",
+            "Patient Counseling"
+        ],
+        "experience_years": 0.0,
+        "education": "MBBS",
+        "preferred_roles": [],
+        "gender": "Not specified",
+        "maternity_leave": "Not specified"
+    },
+    {
+        "candidate_id": "R010E30DE",
+        "name": "DR. ANANYA ROY",
+        "skills": [
+            "MBBS",
+            "MS",
+            "General Medicine",
+            "Internal Medicine",
+            "Patient Diagnosis",
+            "Clinical Examination",
+            "Patient Care",
+            "Medical Records",
+            "Pediatrics",
+            "Surgery",
+            "Treatment Planning",
+            "Patient Counseling"
+        ],
+        "experience_years": 4.0,
+        "education": "MBBS",
+        "preferred_roles": [
+            "General Physician",
+            "Medical Officer"
+        ],
+        "gender": "Not specified",
+        "maternity_leave": "Not specified"
+    },
+    {
+        "candidate_id": "RD4FC0197",
+        "name": "DR. ANANYA ROY",
+        "skills": [
+            "MBBS",
+            "MS",
+            "General Medicine",
+            "Internal Medicine",
+            "Patient Diagnosis",
+            "Clinical Examination",
+            "Patient Care",
+            "Medical Records",
+            "Pediatrics",
+            "Surgery",
+            "Treatment Planning",
+            "Patient Counseling"
+        ],
+        "experience_years": 4.0,
+        "education": "MBBS",
+        "preferred_roles": [
+            "General Physician",
+            "Medical Officer"
+        ],
+        "gender": "Not specified",
+        "maternity_leave": "Not specified"
+    },
+    {
+        "candidate_id": "R1651B586",
+        "name": "DR. ANANYA ROY",
+        "skills": [
+            "MBBS",
+            "MS",
+            "General Medicine",
+            "Internal Medicine",
+            "Patient Diagnosis",
+            "Clinical Examination",
+            "Patient Care",
+            "Medical Records",
+            "Pediatrics",
+            "Surgery",
+            "Treatment Planning",
+            "Patient Counseling"
+        ],
+        "experience_years": 4.0,
+        "education": "MBBS",
+        "preferred_roles": [
+            "General Physician",
+            "Medical Officer"
+        ],
+        "gender": "Not specified",
+        "maternity_leave": "Not specified"
+    },
+    {
+        "candidate_id": "RD4639709",
+        "name": "DR. ANANYA ROY",
+        "skills": [
+            "MBBS",
+            "MS",
+            "General Medicine",
+            "Internal Medicine",
+            "Patient Diagnosis",
+            "Clinical Examination",
+            "Patient Care",
+            "Medical Records",
+            "Pediatrics",
+            "Surgery",
+            "Treatment Planning",
+            "Patient Counseling"
+        ],
+        "experience_years": 4.0,
+        "education": "MBBS",
+        "preferred_roles": [
+            "General Physician",
+            "Medical Officer"
+        ],
+        "gender": "Not specified",
+        "maternity_leave": "Not specified"
+    },
+    {
+        "candidate_id": "RB1FC5572",
+        "name": "DR. RIYA SENGeneral Physician | MBBS, MD (General Medicine)",
+        "skills": [
+            "MBBS",
+            "MD",
+            "MS",
+            "General Medicine",
+            "Patient Care",
+            "Clinical Diagnosis"
+        ],
+        "experience_years": 4.0,
+        "education": "MBBS",
+        "preferred_roles": [
+            "General Physician",
+            "Medical Officer"
+        ],
+        "gender": "Not specified",
+        "maternity_leave": "Not specified"
+    },
+    {
+        "candidate_id": "R3E71D36E",
+        "name": "DR. ANANYA ROY",
+        "skills": [
+            "MBBS",
+            "MS",
+            "General Medicine",
+            "Internal Medicine",
+            "Patient Diagnosis",
+            "Clinical Examination",
+            "Patient Care",
+            "Medical Records",
+            "Pediatrics",
+            "Surgery",
+            "Treatment Planning",
+            "Patient Counseling"
+        ],
+        "experience_years": 4.0,
+        "education": "MBBS",
+        "preferred_roles": [
+            "General Physician",
+            "Medical Officer"
+        ],
+        "gender": "Not specified",
+        "maternity_leave": "Not specified"
+    },
+    {
+        "candidate_id": "R7FDFF5D5",
+        "name": "DR. RIYA SENGeneral Physician | MBBS, MD (General Medicine)",
+        "skills": [
+            "MBBS",
+            "MD",
+            "MS",
+            "General Medicine",
+            "Patient Care",
+            "Clinical Diagnosis"
+        ],
+        "experience_years": 4.0,
+        "education": "MBBS",
+        "preferred_roles": [
+            "General Physician",
+            "Medical Officer"
+        ],
+        "gender": "Not specified",
+        "maternity_leave": "Not specified"
+    },
+    {
+        "candidate_id": "RC5C959A7",
+        "name": "DR. RIYA SENGeneral Physician | MBBS, MD (General Medicine)",
+        "skills": [
+            "MBBS",
+            "MD",
+            "MS",
+            "General Medicine",
+            "Patient Care",
+            "Clinical Diagnosis"
+        ],
+        "experience_years": 4.0,
+        "education": "MBBS",
+        "preferred_roles": [
+            "General Physician",
+            "Medical Officer"
+        ],
+        "gender": "Not specified",
+        "maternity_leave": "Not specified"
+    }
+]

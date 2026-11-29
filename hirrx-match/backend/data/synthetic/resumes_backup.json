@@ -1,0 +1,499 @@
+[
+    {
+        "candidate_id": "R001",
+        "name": "Aarav Sharma",
+        "skills": [
+            "Python",
+            "SQL",
+            "Machine Learning",
+            "Pandas"
+        ],
+        "experience_years": 3,
+        "education": "B.Tech",
+        "gender": "Male",
+        "maternity_leave": false
+    },
+    {
+        "candidate_id": "R002",
+        "name": "Priya Das",
+        "skills": [
+            "Python",
+            "SQL",
+            "Power BI",
+            "Excel"
+        ],
+        "experience_years": 2,
+        "education": "B.Tech",
+        "gender": "Female",
+        "maternity_leave": true
+    },
+    {
+        "candidate_id": "R003",
+        "name": "Rahul Verma",
+        "skills": [
+            "Java",
+            "Spring Boot",
+            "SQL",
+            "Docker"
+        ],
+        "experience_years": 4,
+        "education": "B.Tech",
+        "gender": "Male",
+        "maternity_leave": false
+    },
+    {
+        "candidate_id": "R004",
+        "name": "Ananya Roy",
+        "skills": [
+            "Python",
+            "Machine Learning",
+            "TensorFlow",
+            "Pandas"
+        ],
+        "experience_years": 3,
+        "education": "M.Tech",
+        "gender": "Female",
+        "maternity_leave": false
+    },
+    {
+        "candidate_id": "R005",
+        "name": "Rohan Gupta",
+        "skills": [
+            "React",
+            "JavaScript",
+            "Node.js",
+            "MongoDB"
+        ],
+        "experience_years": 2,
+        "education": "B.Tech",
+        "gender": "Male",
+        "maternity_leave": false
+    },
+    {
+        "candidate_id": "R006",
+        "name": "Sneha Paul",
+        "skills": [
+            "Python",
+            "SQL",
+            "Excel",
+            "Power BI"
+        ],
+        "experience_years": 1,
+        "education": "B.Sc",
+        "gender": "Female",
+        "maternity_leave": false
+    },
+    {
+        "candidate_id": "R007",
+        "name": "Vikram Singh",
+        "skills": [
+            "Java",
+            "Python",
+            "SQL",
+            "AWS"
+        ],
+        "experience_years": 5,
+        "education": "B.Tech",
+        "gender": "Male",
+        "maternity_leave": false
+    },
+    {
+        "candidate_id": "R008",
+        "name": "Meera Nair",
+        "skills": [
+            "React",
+            "JavaScript",
+            "CSS",
+            "HTML"
+        ],
+        "experience_years": 3,
+        "education": "B.Tech",
+        "gender": "Female",
+        "maternity_leave": true
+    },
+    {
+        "candidate_id": "R009",
+        "name": "Karan Das",
+        "skills": [
+            "Python",
+            "Django",
+            "PostgreSQL",
+            "Docker"
+        ],
+        "experience_years": 2,
+        "education": "B.Tech",
+        "gender": "Male",
+        "maternity_leave": false
+    },
+    {
+        "candidate_id": "R010",
+        "name": "Isha Sen",
+        "skills": [
+            "Machine Learning",
+            "Python",
+            "NLP",
+            "TensorFlow"
+        ],
+        "experience_years": 4,
+        "education": "M.Tech",
+        "gender": "Female",
+        "maternity_leave": false
+    },
+    {
+        "candidate_id": "R011",
+        "name": "Aditya Roy",
+        "skills": [
+            "SQL",
+            "Excel",
+            "Power BI",
+            "Tableau"
+        ],
+        "experience_years": 3,
+        "education": "B.Com",
+        "gender": "Male",
+        "maternity_leave": false
+    },
+    {
+        "candidate_id": "R012",
+        "name": "Kavya Sharma",
+        "skills": [
+            "Python",
+            "SQL",
+            "Pandas",
+            "NumPy"
+        ],
+        "experience_years": 2,
+        "education": "B.Tech",
+        "gender": "Female",
+        "maternity_leave": false
+    },
+    {
+        "candidate_id": "R013",
+        "name": "Arjun Mehta",
+        "skills": [
+            "React",
+            "Node.js",
+            "JavaScript",
+            "MongoDB"
+        ],
+        "experience_years": 4,
+        "education": "B.Tech",
+        "gender": "Male",
+        "maternity_leave": false
+    },
+    {
+        "candidate_id": "R014",
+        "name": "Riya Gupta",
+        "skills": [
+            "Java",
+            "Spring Boot",
+            "SQL",
+            "Microservices"
+        ],
+        "experience_years": 3,
+        "education": "B.Tech",
+        "gender": "Female",
+        "maternity_leave": true
+    },
+    {
+        "candidate_id": "R015",
+        "name": "Dev Patel",
+        "skills": [
+            "Python",
+            "AWS",
+            "Docker",
+            "Kubernetes"
+        ],
+        "experience_years": 5,
+        "education": "B.Tech",
+        "gender": "Male",
+        "maternity_leave": false
+    },
+    {
+        "candidate_id": "R016",
+        "name": "Nisha Roy",
+        "skills": [
+            "Python",
+            "SQL",
+            "Machine Learning",
+            "Scikit-learn"
+        ],
+        "experience_years": 2,
+        "education": "M.Sc",
+        "gender": "Female",
+        "maternity_leave": false
+    },
+    {
+        "candidate_id": "R017",
+        "name": "Aman Khan",
+        "skills": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "React"
+        ],
+        "experience_years": 1,
+        "education": "BCA",
+        "gender": "Male",
+        "maternity_leave": false
+    },
+    {
+        "candidate_id": "R018",
+        "name": "Tanya Bose",
+        "skills": [
+            "Python",
+            "SQL",
+            "Excel",
+            "Tableau"
+        ],
+        "experience_years": 4,
+        "education": "B.Tech",
+        "gender": "Female",
+        "maternity_leave": false
+    },
+    {
+        "candidate_id": "R019",
+        "name": "Sahil Jain",
+        "skills": [
+            "Java",
+            "Python",
+            "SQL",
+            "Git"
+        ],
+        "experience_years": 3,
+        "education": "B.Tech",
+        "gender": "Male",
+        "maternity_leave": false
+    },
+    {
+        "candidate_id": "R020",
+        "name": "Diya Das",
+        "skills": [
+            "Python",
+            "NLP",
+            "Machine Learning",
+            "Pandas"
+        ],
+        "experience_years": 2,
+        "education": "M.Tech",
+        "gender": "Female",
+        "maternity_leave": true
+    },
+    {
+        "candidate_id": "R021",
+        "name": "Manish Kumar",
+        "skills": [
+            "SQL",
+            "Power BI",
+            "Excel",
+            "Python"
+        ],
+        "experience_years": 5,
+        "education": "B.Com",
+        "gender": "Male",
+        "maternity_leave": false
+    },
+    {
+        "candidate_id": "R022",
+        "name": "Pooja Sen",
+        "skills": [
+            "React",
+            "JavaScript",
+            "Node.js",
+            "Git"
+        ],
+        "experience_years": 3,
+        "education": "B.Tech",
+        "gender": "Female",
+        "maternity_leave": false
+    },
+    {
+        "candidate_id": "R023",
+        "name": "Kunal Shah",
+        "skills": [
+            "Python",
+            "Django",
+            "SQL",
+            "AWS"
+        ],
+        "experience_years": 4,
+        "education": "B.Tech",
+        "gender": "Male",
+        "maternity_leave": false
+    },
+    {
+        "candidate_id": "R024",
+        "name": "Maya Paul",
+        "skills": [
+            "Python",
+            "Machine Learning",
+            "TensorFlow",
+            "SQL"
+        ],
+        "experience_years": 3,
+        "education": "M.Tech",
+        "gender": "Female",
+        "maternity_leave": false
+    },
+    {
+        "candidate_id": "R025",
+        "name": "Nikhil Roy",
+        "skills": [
+            "Java",
+            "Spring Boot",
+            "Docker",
+            "AWS"
+        ],
+        "experience_years": 2,
+        "education": "B.Tech",
+        "gender": "Male",
+        "maternity_leave": false
+    },
+    {
+        "candidate_id": "R026",
+        "name": "Aditi Sharma",
+        "skills": [
+            "Python",
+            "SQL",
+            "Pandas",
+            "Power BI"
+        ],
+        "experience_years": 1,
+        "education": "B.Tech",
+        "gender": "Female",
+        "maternity_leave": true
+    },
+    {
+        "candidate_id": "R027",
+        "name": "Suman Das",
+        "skills": [
+            "React",
+            "JavaScript",
+            "HTML",
+            "CSS"
+        ],
+        "experience_years": 2,
+        "education": "BCA",
+        "gender": "Male",
+        "maternity_leave": false
+    },
+    {
+        "candidate_id": "R028",
+        "name": "Neha Verma",
+        "skills": [
+            "Python",
+            "SQL",
+            "Machine Learning",
+            "NumPy"
+        ],
+        "experience_years": 4,
+        "education": "M.Sc",
+        "gender": "Female",
+        "maternity_leave": false
+    },
+    {
+        "candidate_id": "R029",
+        "name": "Ritesh Singh",
+        "skills": [
+            "Java",
+            "SQL",
+            "Spring Boot",
+            "Git"
+        ],
+        "experience_years": 3,
+        "education": "B.Tech",
+        "gender": "Male",
+        "maternity_leave": false
+    },
+    {
+        "candidate_id": "R030",
+        "name": "Simran Kaur",
+        "skills": [
+            "Python",
+            "Excel",
+            "SQL",
+            "Power BI"
+        ],
+        "experience_years": 2,
+        "education": "B.Tech",
+        "gender": "Female",
+        "maternity_leave": false
+    },
+    {
+        "candidate_id": "RAFF29B77",
+        "name": "ARPITA PAUL",
+        "skills": [
+            "Python",
+            "Java",
+            "C++",
+            "SQL",
+            "FastAPI",
+            "React",
+            "JavaScript",
+            "PostgreSQL",
+            "Machine Learning",
+            "TensorFlow",
+            "Pandas",
+            "NumPy",
+            "Git",
+            "REST API"
+        ],
+        "experience_years": 0,
+        "education": "B.Com",
+        "gender": "Not specified",
+        "maternity_leave": "Not specified"
+    },
+    {
+        "candidate_id": "RE1CCC048",
+        "name": "ARPITA PAUL",
+        "skills": [
+            "Python",
+            "Java",
+            "C++",
+            "SQL",
+            "FastAPI",
+            "React",
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Node.js",
+            "PostgreSQL",
+            "Machine Learning",
+            "TensorFlow",
+            "Pandas",
+            "NumPy",
+            "Power BI",
+            "NLP",
+            "Git",
+            "REST API"
+        ],
+        "experience_years": 0,
+        "education": "B.Tech",
+        "gender": "Not specified",
+        "maternity_leave": "Not specified"
+    },
+    {
+        "candidate_id": "RB2B27660",
+        "name": "Arpita Paul",
+        "skills": [
+            "Python",
+            "Java",
+            "SQL",
+            "FastAPI",
+            "React",
+            "JavaScript",
+            "PostgreSQL",
+            "TensorFlow",
+            "Power BI",
+            "Excel",
+            "Git"
+        ],
+        "experience_years": 0,
+        "education": "B.Tech",
+        "preferred_roles": [
+            "Data Analyst"
+        ],
+        "gender": "Not specified",
+        "maternity_leave": "Not specified"
+    }
+]
